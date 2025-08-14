@@ -1,0 +1,22 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #f6f7f9; }
+
+a { text-decoration: none; color: inherit; }
+
+header { background: #0047ff; color: white; padding: 10px; }
+
+header nav a { margin: 0 10px; color: white; }
+
+header form { display: inline-block; margin-left: 20px; }
+
+header input { padding: 4px; }
+
+main { display: grid; grid-template-columns: 150px 1fr 150px; gap: 10px; padding: 10px; }
+
+aside { background: #00d0f2; min-height: 300px; }
+
+section { background: white; padding: 10px; }
+
+footer { background: #fff; color: #555; text-align: center; padding: 10px; margin-top: 10px; }
